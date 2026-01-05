@@ -1,0 +1,139 @@
+.footer {
+  width: 100%;
+  bottom: 0;
+      background-color: rgb(9, 174, 239);
+
+  color: white;
+  padding: 0px 0;
+} 
+ul {
+  list-style-type: none; /* Removes the bullet points */
+      padding-left: 0rem;
+ 
+    
+}
+.footer-head
+{
+  color: #878787;
+  font-size: 12px;
+  margin-bottom: 12px;
+
+}
+li
+{
+  font-size: 12px;
+    color: #fff;
+   font-weight: 600;
+}
+.link
+{
+  color: white;
+   text-decoration: none;
+}
+.stype
+{
+     text-decoration: none;
+     color: white;
+
+}
+.link:hover
+{
+  text-decoration: underline;
+
+}
+.container-fluid
+{
+  padding: 40px 20px 0;
+  background-color:#172337;
+}
+.pText
+{
+      white-space: nowrap;
+    color: #fff;
+    font-size: 12px;
+    line-height: 5px;
+    margin-bottom: 0rm;
+}
+.socialLink
+{
+  margin: 0;
+  display: flex;
+}
+.sItem
+{
+      margin-right: 16px;
+}
+.footer-bottom
+{
+   border-top: 1px solid #ccc;
+   margin-top:40px;
+       display: flex;
+       margin-top: 39px;
+    margin-bottom: 30px;
+    justify-content: space-between;
+
+   
+   
+}
+
+@media screen and (max-width: 767px) {
+  .footer-bottom{
+    display: block;
+  }
+}
+  @media screen and ((min-width: 992px)) {
+  .pText{
+    font-size: 8px;
+
+  }
+  .link
+  {
+    font-size: 8px;
+  }
+}
+
+
+
+.v1
+{
+      border-top: 1px solid #ccc
+}
+
+
+#container1
+{
+  background-color: #fefefe;
+
+}
+.cf
+{
+  background-color:lightcyan;
+  width: 100%;
+}
+.cm2
+{
+  color :rgb(1, 1, 1);
+}
+
+@media screen and (min-width: 300px) and (max-width: 768px) {
+ .rcs
+{
+  display: contents;
+}
+}
+.clink
+{
+  text-decoration: none;
+  color: black;
+}
+.clink1
+{
+   text-decoration: none;
+   color: #0d6efd;
+}
+.span1
+{
+  display: flex;
+  gap: 3 rem !important;
+  flex-wrap: wrap;
+}

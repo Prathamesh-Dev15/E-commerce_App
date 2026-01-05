@@ -1,0 +1,448 @@
+<div class="container-fluid" style="background-color:#f1f3f6 ;">
+
+    <div class="row " style=" margin-left: 25px;">
+        <div class="col-md-12">
+
+            <div class="row mt-4 mb-4 rowset">
+                <div class="col-md-8  col-12">
+
+                    <!-- <div class="card p-3 mb-3">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap">
+
+                            <div class="d-flex align-items-center mb-2 ">
+                                 <div id="IconDesign" class="d-flex justify-content-center align-items-center">
+                                    1
+                                </div> 
+
+                                 <h6 class="ms-2 mb-0 fw-bold text-secondary text-uppercase">
+                                    LOGIN <i class="fa fa-check text-primary"></i>
+                                </h6> 
+                            </div>
+
+                           <button type="button" class="btn btn-outline-primary">CHANGE</button> 
+                        </div>
+
+                  <div class="mt-2">
+
+                            <span class="fw-bold">Prathamesh Gosavi</span>
+                            <span class="ms-2 text-muted">+918668581788</span>
+                        </div> 
+                    </div> -->
+                    <div class="card p-3 mb-3">
+                        <div class="addressCss mt-2">
+                            <div class="iconHeading mb-3">
+                                <div id="IconDesign" class="icon2">
+                                    1
+                                </div>
+                                <h6 class="hh2">
+                                    DEVIVERY ADDRESS <i class="fa fa-check text-primary"></i>
+                                </h6>
+                            </div>
+                            <button type="button" class="btn btn-outline-warning" (click)="ChooseAddress(userId)">Choose
+                                Address</button>
+
+                            <button type="button" class="btn btn-outline-primary" (click)="toggleAddressForm()">add
+                                Address</button>
+
+
+
+                        </div>
+
+                        <!-- address form  -->
+                        <div *ngIf="showAddressForm" class="mt-3" style="background-color: white;">
+
+                            <div class="row mt-3" style="background-color: #e6e6e6;">
+                                <div class="col-md-1"></div>
+                                <div class="col-md-8" style="border-radius: 10px;">
+                                    <form [formGroup]="addressForm" (ngSubmit)="addressSubmit()">
+                                        <div class="row">
+                                            <h1 class="mt-3">Add Your Address</h1>
+                                            <div class="col-md-6">
+                                                <div class="mb-3 mt-3">
+
+                                                    <input type="text" class="form-control" placeholder="Full Name"
+                                                        required formControlName="fullName">
+
+                                                    <div class="invalid-feedback">Enter the FullName</div>
+                                                </div>
+                                                <div class="mb-3 mt-3">
+                                                    <input type="text" class="form-control" required
+                                                        placeholder="PinCode" formControlName="pincode">
+                                                    <div class="invalid-feedback">Enter the PinCode</div>
+                                                </div>
+
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="mb-3 mt-3">
+                                                    <input type="text" class="form-control" required
+                                                        placeholder="10 Digit Mobile Number"
+                                                        formControlName="mobileNumber">
+                                                    <div class="invalid-feedback">Please enter your Mobile Number.</div>
+                                                </div>
+                                                <div class="mb-3">
+                                                    <input type="text" class="form-control" required
+                                                        placeholder="Locality" formControlName="locality">
+                                                    <div class="invalid-feedback">Please enter your Locality.</div>
+                                                </div>
+
+
+
+                                            </div>
+
+                                            <div class="col-md-12">
+                                                <div class="mb-3">
+                                                    <textarea class="form-control" rows="3"
+                                                        placeholder="Address (area & street)" required
+                                                        formControlName="addressLine"></textarea>
+                                                    <div class="invalid-feedback"> Please enter your address.</div>
+                                                </div>
+                                            </div>
+
+                                            <div class="row">
+                                                <div class="col-md-6">
+                                                    <div class="mb-3">
+                                                        <input type="text" class="form-control" required
+                                                            placeholder="City/distrik/town" formControlName="city">
+                                                        <div class="invalid-feedback">Enter the city or distrik or town
+                                                        </div>
+                                                    </div>
+                                                    <div class="mb-3">
+                                                        <input type="text" class="form-control"
+                                                            placeholder="Landmark(Optional)" formControlName="landMark">
+                                                        <div class="invalid-feedback">Enter the LamdMark</div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <div class="mb-3">
+                                                        <div class="btn-group w-100">
+                                                            <button
+                                                                class="btn btn-outline-secondary dropdown-toggle w-100 text-start"
+                                                                type="button" data-bs-toggle="dropdown"
+                                                                aria-expanded="false">
+                                                                {{stateMap[addressForm.get('state')?.value] || '--
+                                                                Select the
+                                                                State
+                                                                --' }}
+                                                            </button>
+                                                            <ul class="dropdown-menu w-100">
+                                                                <li><a class="dropdown-item"
+                                                                        (click)="addressForm.get('state')?.setValue(1)">Maharashtra</a>
+                                                                </li>
+                                                                <li><a class="dropdown-item"
+                                                                        (click)="addressForm.get('state')?.setValue(2)">Gujarat</a>
+                                                                </li>
+
+
+
+                                                                <li><a class="dropdown-item"
+                                                                        (click)="addressForm.get('state')?.setValue(3)">Delhi</a>
+                                                                </li>
+                                                                <li><a class="dropdown-item"
+                                                                        (click)="addressForm.get('state')?.setValue(4)">Karnataka</a>
+                                                                </li>
+                                                                <li><a class="dropdown-item"
+                                                                        (click)="addressForm.get('state')?.setValue(5)">Tamil
+                                                                        Nadu</a></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="invalid-feedback">Please select your state.</div>
+                                                    </div>
+
+                                                    <div class="mb-3">
+                                                        <input type="text" class="form-control"
+                                                            placeholder="alternative  Number (Optional)"
+                                                            formControlName="alternateMobileNumber">
+                                                        <div class="invalid-feedback">Enter the alternative alternative
+                                                            Number</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-12">
+                                                <div class="mb-3">
+                                                    <label class="form-label d-block">Address Type</label>
+
+                                                    <div class="form-check form-check-inline">
+                                                        <input class="form-check-input" type="radio" id="home"
+                                                            name="addressType" value="1" formControlName="addressType">
+                                                        <label class="form-check-label" for="home">Home</label>
+                                                    </div>
+
+                                                    <div class="form-check form-check-inline">
+                                                        <input class="form-check-input" type="radio" id="work"
+                                                            name="addressType" value="2" formControlName="addressType">
+                                                        <label class="form-check-label" for="work">Work</label>
+                                                    </div>
+                                                </div>
+
+
+                                            </div>
+                                            <button type="submit" class="btn btn-primary mb-3 mt-3">Save
+                                                Address</button>
+
+                                        </div>
+                                    </form>
+
+
+                                </div>
+                                <div class="col-md-3"></div>
+                            </div>
+                        </div>
+
+                        <div *ngIf="chooseAddressList && !confirmedSelectedAddress">
+                            <div class="row" *ngFor="let addr of listOfAddresses; let i = index">
+                                <div class="col-md-12 mb-2">
+                                    <div class="card p-3 mt-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="selectedAddress"
+                                                [value]="addr" [(ngModel)]="selectedAddress" id="address{{i}}" />
+                                            <label class="form-check-label" for="address{{i}}">
+                                                <h5>
+                                                    {{ addr.fullName }}
+                                                    <span *ngIf="addr.addressType === 1">(Home)</span>
+                                                    <span *ngIf="addr.addressType === 2">(Work)</span>
+                                                </h5>
+                                                <p>{{ addr.addressLine }}, {{ addr.locality }}, {{ addr.city }} - {{
+                                                    addr.pincode }}</p>
+                                                <p>State: {{ stateMap[addr.state] }}</p>
+                                                <p>
+                                                    Mobile: {{ addr.mobileNumber }}
+                                                    <span *ngIf="addr.alternateMobileNumber"> / {{
+                                                        addr.alternateMobileNumber }}</span>
+                                                </p>
+                                                <p *ngIf="addr.landMark">Landmark: {{ addr.landMark }}</p>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+ <button *ngIf="selectedAddress" class="btn btn-primary mt-2" (click)="confirmAddress()">
+                                Save and Deliver Here
+                            </button>
+                            </div>
+
+                           
+                        </div>
+
+                        <div *ngIf="confirmedSelectedAddress" class="mt-3">
+                            <div class="card p-3">
+                                <h5>
+                                    {{ confirmedSelectedAddress.fullName }}
+                                    <span *ngIf="confirmedSelectedAddress.addressType === 1">(Home)</span>
+                                    <span *ngIf="confirmedSelectedAddress.addressType === 2">(Work)</span>
+                                </h5>
+                                <p>{{ confirmedSelectedAddress.addressLine }}, {{ confirmedSelectedAddress.locality }},
+                                    {{ confirmedSelectedAddress.city }} - {{ confirmedSelectedAddress.pincode }}</p>
+                                <p>State: {{ stateMap[confirmedSelectedAddress.state] }}</p>
+                                <p>
+                                    Mobile: {{ confirmedSelectedAddress.mobileNumber }}
+                                    <span *ngIf="confirmedSelectedAddress.alternateMobileNumber"> /
+                                        {{ confirmedSelectedAddress.alternateMobileNumber }}
+                                    </span>
+                                </p>
+                                <p *ngIf="confirmedSelectedAddress.landMark">Landmark: {{
+                                    confirmedSelectedAddress.landMark }}</p>
+
+                                <!-- Change button -->
+                                <button class="btn btn-warning btn-sm" (click)="changeAddress(userId)">
+                                    Change Address
+                                </button>
+                            </div>
+                        </div>
+
+
+
+
+
+                        <div class="mt-2 mb-2">
+                            <span class="fw-bold"> </span>
+                            <span class="">
+                                <span></span></span>
+                        </div>
+
+                       
+                    </div>
+
+                    <div class="card pb-3 mb-3">
+                        <div class="card-header text-white bg-primary ">
+                            <div class="iconHeading mb-3">
+                                <div id="IconDesign" class="icon2">
+                                    2
+                                </div>
+                                <h6 class="hh4">
+                                    Order Summary
+                                </h6>
+                            </div>
+                        </div>
+                        <div class="card-body" *ngFor="let item of orders">
+                            <div class="row" >
+
+
+                                <div class="col-md-3">
+                                    <div>
+                                        <img [src]="item.productImageUrl" class="img-thumbnail mt-10" />
+
+                                    </div>
+
+                                </div>
+                                <div class="col-md-9">
+                                    <p class="itemName mt-3">
+                                        {{item.name}}
+                                    </p>
+                                    <p style="color: grey;">
+                                        Seller:Nashik E-Commerce:
+                                        <img src="../../Assets/Images/flp.png" alt="Plus Icon" height="12" />
+
+
+                                    </p>
+
+                                    <div class="row ">
+                                        <div class="col-md-3  pricesection">
+                                            <p>
+                                                <span>
+                                                    <s class="oldPrice">₹{{ item.price }}</s>
+
+                                                </span>
+                                            </p>
+                                        </div>
+                                        <div class="col-md-3  pricesection">
+
+                                          <span class="itemDiscountVal">
+  ₹{{ item.finalPrice * item.quantity }}
+</span>
+
+                                        </div>
+                                        <div class="col-md-3  pricesection">
+                                            <p>
+                                                <span id="discountperc">{{ item.discountPercentage }}% Off <i
+                                                        class="bi-info-circle"></i>
+                                                </span>
+                                                 <span class="itemDiscountVal">
+    ₹{{ item.finalPrice * item.quantity }}
+  </span>
+
+                                            </p>
+                                        </div>
+                                        
+
+                                        <p class="mb-1">Protect extra fees
+                                            + ₹20 Protect Extra Fee
+                                            <i class="bi-info-circle"></i>
+
+                                        </p>
+                                        <p>Or Pay
+                                            +12 <img src="../../Assets/Images/icon.webp" alt="Plus Icon" height="12" />
+                                            23
+
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                
+                                    <div class="col-md-3"></div>
+                                    <div class="col-md-6 mt-2">
+                                        
+                                        <button class="btn-plus" (click)="incrementQuantity(item)">+</button>
+
+<div class="quantcount">
+  {{ item.quantity }}
+</div>
+
+<button class="btn-minus" (click)="decrementQuantity(item)">-</button>
+
+                                        
+                                    
+                                        </div>
+                                    <div class="col-md-3">
+                                        
+                                        <button class="btn btn-danger" (click)="removeProduct(item)">Remove</button>
+                                        </div>
+                                
+                                    </div>
+
+                               
+                                
+
+                            </div>
+                            
+
+                        </div>
+                       
+
+
+                    </div>
+
+                    <div class="card mt-3">
+                        <div class="card-body" style="border-bottom: 1px solid #b0b3b8;">
+                            <!-- <h5 class="card-title" style="color: gray">Use GST InVoice</h5> -->
+                            <div class="col-md-12">
+
+                                <button class="btn btn-primary " (click)="goToPayment()">continue
+                                </button>
+                            </div>
+                        </div>
+
+
+
+
+                    </div>
+
+
+                </div>
+                <!-- <div class="col-md-1" ></div> -->
+
+                <div class="col-md-4 col-12 price-sticky ">
+                    <div class="card">
+                        <div class="card-body" style="border-bottom: 1px solid #b0b3b8;">
+                            <h5 class="card-title" style="color: gray">Price details</h5>
+
+
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-6 ">Price <img src="../../Assets/Images/ic.png" alt="Plus Icon"
+                                        height="17" /></div>
+                                <div class="col-6 values">{{product?.finalPrice}}</div>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-6"> Protect Extra Fee <img src="../../Assets/Images/ic.png"
+                                        alt="Plus Icon" height="17" /> </div>
+                                <div class="col-6 values">₹10</div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                       
+
+                        </div>
+
+                    </div>
+                    <div>
+                        <div id="rowdes">
+                            <div class="divIcon">
+                                <i id="IconDesign"> </i>
+                                <h6 class="hh66">
+                                    Safe and Secure Payments Easy returns. 100% Authentic products.
+                                </h6>
+                            </div>
+                            <p style="color: gray;">By continuing with the order, you confirm that you are above 18
+                                years of age, and you agree to the Flipkart’s
+                                <a href="#" class="clink">Term of Use</a> and
+                                <a href="#" class="clink">Privacy </a>
+                                <a href="#" class="clink">policy </a>
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="row">
+
+                    </div>
+
+
+                </div>
+            </div>
+            <!-- <div class="col-md-1"></div> -->
+        </div>
+    </div>

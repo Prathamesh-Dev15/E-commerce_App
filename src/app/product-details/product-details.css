@@ -1,0 +1,131 @@
+
+.btn3{
+  background-color: #fb641b;
+    color: white;
+    font-size: 14px;
+    padding: 7px;
+    border: aliceblue;
+    width: 100%;
+}
+.btn2{
+  background-color:white;
+    color:#212121;
+    font-size: 14px;
+    padding: 7px;
+    border: aliceblue;
+    width: 100%;
+    font-weight: 600;
+}
+.btn1{
+  background-color:rgb(231, 150, 9);
+    color: white;
+    font-size: 14px;
+    padding: 7px;
+    border: aliceblue;
+    width: 100%;
+    border: 1px solid var(--color-grey-grade2);
+}
+.quantcount{
+   padding: 3px 6px;
+    width: 46px;
+    height: 26px;
+    color: rgb(5, 5, 5);
+    background-color: rgb(245, 247, 245);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    border-radius: 2px;
+    margin: 0.6px;
+    margin: 0 5px;
+
+    vertical-align: middle;
+    text-align: center;
+    /* border: none; */
+    font-size: 14px;
+       font-weight: 550;
+}
+.btn-danger {
+         --bs-btn-line-height: 12.5px;
+         color: black;
+        
+         background-color :white;
+}
+.btn-primary {
+         --bs-btn-line-height: 12.5px;
+         color: black;
+        
+         background-color :white;
+
+}
+.btn-warning
+ {
+           --bs-btn-line-height: 12.5px;
+            color: black;
+        
+         background-color :white;
+
+ }
+
+.btn-minus
+{
+      width: 25px;
+    height: 23px;
+    background: linear-gradient(#ff4d4f);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50%;
+    padding-top: 1px;
+    line-height: 1;
+}
+
+.btn-plus
+{
+  
+    background: linear-gradient(#6f1ac4);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50%;
+    padding-top: 1px;
+    line-height: 1;
+}
+.card
+{
+        /* background-color: rgb(9, 174, 239); */
+
+   /* justify-content: center; */
+   /* text-align: center; */
+   /* margin-top: 60px; */
+   border-radius: 10px;
+   
+
+} 
+.product_Name
+{ 
+font-size: 18px;
+    font-weight: 400;
+    /* display: contents; */
+    color: #212121;
+
+}
+.review_rat
+{
+ color: gray;
+    font-size: 15px;
+    font-weight: 600;
+}
+.discount_price
+{
+ font-size: 18px;
+    font-weight: 600;
+    color: #484242;
+}
+.price
+{
+  color:  rgb(21, 20, 20);
+  font-size: 16px;
+    font-weight: 700;
+}
+

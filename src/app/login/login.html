@@ -1,0 +1,70 @@
+<div class="container-fluid w-100">
+  <div class="row">
+    <div class="col-md-2"></div>
+
+    <div class="col-md-8">
+      <div class="row">
+        <div class="col-md-6">
+        <form (ngSubmit)="onLogin()" (keydown.enter)="onLogin()">
+        <h2 class="">Login</h2>
+        <p id=p-color>Welcome back! Sign in to your account</p>
+    
+        <div class="mb-3">
+
+          <label for="email" class="form-label">
+            <i class="bi bi-envelope-fill"></i> 
+            Email
+          </label>
+          <input type="email" [(ngModel)]="loginObj.email" class="form-control" name="email" id="email"
+            placeholder="Enter the email" aria-describedby="emailHelp">
+        </div>
+        <div class="mb-3">
+
+          <label for="password" class="form-label text-dark"> 
+            <i class="bi bi-lock-fill"></i>
+Password</label>
+
+          <input type="password" [(ngModel)]="loginObj.password" name="password" id="password" class="form-control"
+            placeholder="enter the password">
+        </div>
+
+        <div class="row">
+    <button type="submit" class="btn btn-primary btn-sm">Login</button>
+          
+        </div>
+
+
+
+
+      </form>
+</div>
+        <div class="col-md-6 signup" id="registerBlock"> 
+
+          <div class="card " style="border: none;">
+        <div class="card-body" style="border: none; margin-top: 20px;"> 
+          <h1 class="card-title"style="color:white ; margin-top: 10px;">Create New Account</h1>
+
+          <p style="color: white; margin-top: 20px; "> Create your own Account</p>
+          
+        </div>
+        <div class="card-footer" style="margin-top: 20px; margin-bottom: 10px; border: none;">
+          <button class="reg_btn" routerLink="/signup">Register Now</button>
+          
+         
+          
+        </div>
+      </div>
+         
+
+
+
+        </div>
+      </div>
+      
+    </div>
+    <div class="col-md-2"></div>
+
+  </div>
+
+
+</div>

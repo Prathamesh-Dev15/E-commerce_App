@@ -1,0 +1,263 @@
+.rowset
+{
+    margin-left: -29px;
+    margin-right: 10px;
+}
+.card
+{
+    border-radius: 1px;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, .2);
+    border-radius: 15px;
+
+}
+.values
+{
+    text-align: right;
+}
+.TM
+{
+    font-size: 18px;
+    font-weight: 550;
+}
+.TMV
+{
+   font-size: 18px;
+    font-weight: 550;
+  
+    text-align: right;
+}
+.boldtext
+{
+    color: rgb(77, 177, 77);
+    font-size: larger;
+    font-weight: 600;
+    margin-left: 10px;
+}
+.price-sticky {
+  position: sticky;
+  top: 80px;   
+  height: fit-content;
+  border-radius: 8px;
+}
+
+#rowdes
+{
+    margin-bottom: 50px;
+}
+.divIcon
+{
+       padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+    color: #878787;
+        background: url(../../Assets/Images/user.svg) no-repeat 0 50%;
+    background-size: 25px 31px;
+}
+#IconDesign
+{  background-color: gray; 
+            color: white; 
+           
+            font-size: 14px; 
+            border-radius: 50%; 
+            margin-right: 10px;
+                margin-left: 11px;
+    
+}
+
+.h6{
+   font-size: 15px;
+    font-weight: 650;
+}
+.hh66{
+  margin-top: 5px;
+    margin-bottom: .5rem;
+    font-weight: 550;
+    line-height: 1.2;
+}
+.h4
+{
+    font-size: 20px;
+    font-weight: 600;
+    color: gray;
+    text-transform: uppercase
+}
+.clink
+{
+  text-decoration: none;
+   color: #0d6efd;
+ 
+}
+.card {
+  border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+}
+.card-header
+{
+      border-radius: 2px;
+
+}
+#btn
+{
+    margin-top: -14px;
+}
+
+#IconDesign {
+  background-color: #f0f0f0;
+  color: #0d6efd;
+  font-weight: 600;
+  border-radius: 6px;
+  width: 28px;
+  height: 28px;
+  font-size: 14px;
+}
+.addressCss
+{
+    display: flex !important;
+     justify-content: space-between  !important;
+     align-items: center !important;
+      flex-wrap: wrap !important;
+   
+}
+.iconHeading
+{
+    align-items: center !important;
+        display: flex !important;
+
+}
+.icon2
+{
+  display: flex !important;        
+  align-items: center !important;
+  justify-content: center !important;
+
+
+
+
+}
+.hh2
+{
+      text-transform: uppercase !important;
+        color: #6c757d !important;
+        margin-bottom: 0 !important;     
+  font-weight: 700 !important;
+    margin-left: 0.5rem !important;   
+
+  
+
+
+
+}
+.hh4
+{
+      text-transform: uppercase !important;
+        color: #f8fcff !important;
+        margin-bottom: 0 !important;     
+  font-weight: 700 !important;
+    margin-left: 0.5rem !important;   
+
+  
+
+
+
+}
+.quantcount{
+   padding: 3px 6px;
+    width: 46px;
+    height: 26px;
+    background-color: rgb(244, 242, 243);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    border-radius: 2px;
+    margin: 0.6px;
+    margin: 0 5px;
+
+    vertical-align: middle;
+    text-align: center;
+    /* border: none; */
+    font-size: 14px;
+       font-weight: 550;
+}
+.btn-minus
+{
+      width: 25px;
+    height: 23px;
+    background: linear-gradient(#ebe7e7);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50%;
+    padding-top: 1px;
+    line-height: 1;
+}
+
+.btn-plus
+{
+      width: 25px;
+    height: 23px;
+    background: linear-gradient(#f1f3f0);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50%;
+    padding-top: 1px;
+    line-height: 1;
+}
+.sfl
+{
+
+    font-size: 13.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 3px;
+     color: black;         /* Normal state */
+  cursor: pointer;
+  text-decoration: none;
+
+
+
+
+
+}
+.sfl:hover {
+  color: #084fd1;  
+  text-decoration: none;        
+}
+.oldPrice {
+color:gray ;
+    text-decoration: line-through;
+    text-decoration-color: gray;
+    text-decoration-thickness: 2px;
+    font-size: 17px;
+    font-weight: 500;
+
+}
+
+.itemDiscountVal
+{
+  font-size: 18px;
+    font-weight: 550;
+    color: black;
+}
+
+#discountperc
+{
+     color: #388e3c;
+     font-weight: 550;
+}
+
+#qun
+{
+ margin-top: 10px;
+  display: flex;
+}
+.btn-primary
+{
+  float: right;
+}
+

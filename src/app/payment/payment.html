@@ -1,0 +1,14 @@
+<div *ngIf="orders.length > 0">
+  <h2>Your Orders</h2>
+  <div *ngFor="let ord of orders" class="order-card">
+    <p>Order ID: {{ ord.orderId }}</p>
+    <p>Amount: ₹{{ ord.amount }}</p>
+    <p>Status: {{ ord.paymentStatus }}</p>
+    <button (click)="payment(ord)" [disabled]="ord.paymentStatus === 'Paid'">Pay Now</button>
+  </div>
+</div>
+
+<div *ngIf="orders.length === 0">
+  <p>No orders found.</p>
+</div>
+

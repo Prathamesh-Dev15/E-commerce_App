@@ -1,0 +1,63 @@
+<div class="container-fluid bg-primary">
+  <div class="row">
+    <div class="col-md-1"></div>
+
+    <div class="col-md-10">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold" href="#">
+          Flipkart
+          <small class="d-block fs-6 fw-normal">Explore Plus</small>
+        </a>
+
+        <!-- Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+
+          <!-- Search Box -->
+          <form class="d-flex mx-lg-4 my-2 my-lg-0 w-50">
+            <input class="form-control me-2" type="search" placeholder="Search for products, brands and more">
+            <button class="btn btn-light" type="submit">🔍</button>
+          </form>
+
+          <!-- Right Menu -->
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+
+            <li class="nav-item">
+              <a class="nav-link text-white fw-semibold" href="#" routerLink="/login">Login</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white fw-semibold" routerLink ="/Home">Home</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-white fw-semibold" href="#" role="button" data-bs-toggle="dropdown">
+                More
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Notification</a></li>
+                <li><a class="dropdown-item" href="#">Customer Care</a></li>
+                <li><a class="dropdown-item" href="#">Advertise</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white fw-semibold" routerLink="/cart" href="#">
+                🛒 Cart
+              </a>
+            </li>
+
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="col-md-1"></div>
+  </div>
+</div>

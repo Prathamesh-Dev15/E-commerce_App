@@ -1,0 +1,223 @@
+#rowdes
+{
+    margin-bottom: 50px;
+
+}
+h6{
+    font-size: 12px;
+    font-weight: 600;
+    margin-left: 5px;
+    margin-right: 7px;
+}
+.divIcon
+{
+       padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+    color: #878787;
+        background: url(../../Assets/Images/user.svg) no-repeat 0 50%;
+    background-size: 25px 31px;
+}
+#IconDesign
+{  background-color: gray; 
+            color: white; 
+           
+            font-size: 14px; 
+            border-radius: 50%; 
+            margin-right: 10px;
+                margin-left: 11px;
+    
+}
+.boldtext
+{
+    color: rgb(77, 177, 77);
+    font-size: smaller;
+}
+.card
+{
+    border-radius: 1px;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, .2);
+
+}
+.TM
+{
+    font-size: 15px;
+    font-weight: 550;
+}
+.TMV
+{
+    font-size: 15px;
+    font-weight: 550;
+    text-align: right;
+}
+.values
+{
+    text-align: right;
+}
+.itemName
+{
+ color: black;
+  text-decoration: none;        
+}
+.itemName:hover {
+  color: #084fd1;  
+  text-decoration: none;        
+}
+.itemDiscountVal
+{
+  font-size: 18px;
+    font-weight: 550;
+    color: black;
+}
+.oldPrice {
+color:gray ;
+    text-decoration: line-through;
+    text-decoration-color: gray;
+    text-decoration-thickness: 2px;
+    font-size: 17px;
+    font-weight: 500;
+
+}
+.mat-badge-medium .mat-badge-content {
+  margin: 0;
+}
+.sfl
+{
+
+    font-size: 13.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 3px;
+     color: black;         /* Normal state */
+  cursor: pointer;
+  text-decoration: none;
+
+
+
+
+
+}
+.sfl:hover {
+  color: #084fd1;  
+  text-decoration: none;        
+}
+
+
+.btn-minus
+{
+      width: 25px;
+    height: 23px;
+    background: linear-gradient(#edecec);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50%;
+    padding-top: 1px;
+    line-height: 1;
+}
+
+.btn-plus
+{
+      width: 25px;
+    height: 23px;
+    background: linear-gradient(#f2f3f2);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50%;
+    padding-top: 1px;
+    line-height: 1;
+}
+.btn-icon
+{
+      width: 25px;
+    height: 23px;
+    background: linear-gradient(#e7f30f);
+
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 50%;
+    padding-top: 1px;
+    line-height: 1;
+}
+.quantcount{
+   padding: 3px 6px;
+    width: 46px;
+    height: 26px;
+    background-color: rgb(245, 243, 244);
+    display: inline-block;
+    border: 1px solid #c2c2c2;
+    border-radius: 2px;
+    margin: 0.6px;
+    margin: 0 5px;
+
+    vertical-align: middle;
+    text-align: center;
+    /* border: none; */
+    font-size: 14px;
+       font-weight: 550;
+}
+
+@media screen and (min-width: 300px) and (max-width:767px) {
+
+.sfl {
+    font-size: 13.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 3px;
+    color: black;
+    cursor: pointer;
+    text-decoration: none;
+    margin-left: 10px;
+}
+}
+#discountperc
+{
+     color: #388e3c;
+     font-weight: 550;
+}
+.order
+{
+
+    font-size: 13.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 3px;
+     color: orange;         /* Normal state */
+  cursor: pointer;
+  text-decoration: none;
+
+
+
+
+
+}
+.order:hover {
+  color: green;  
+  text-decoration: none;        
+}
+
+.price-sticky {
+  position: sticky;
+  top: 80px;   
+  height: fit-content; 
+}
+#qun
+{
+ margin-top: 10px;
+  display: flex;
+}
+
+.img-fluid {
+    max-width: 20%;
+    height: auto;
+}
+  

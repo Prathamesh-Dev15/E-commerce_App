@@ -1,0 +1,128 @@
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* form
+{
+    width: 24%;
+} */
+.login-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh;
+  background: #f4f4f4;
+     margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+form {
+  width: 100%;
+  max-width: 400px;
+
+  background: white;
+  padding: 30px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+.signup
+{
+     width: 100%;
+  max-width: 400px;
+  padding: auto;
+  margin-top: 8px;
+ margin-bottom: 8px;
+border-top-left-radius: 0;
+ border-radius: 10px;
+ 
+
+}
+.card
+{
+        background-color: rgb(9, 174, 239);
+
+   justify-content: center;
+   text-align: center;
+   margin-top: 60px;
+   border-radius: 10px;
+   
+
+}
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+form input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+    width: 40%;
+    padding: 5px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+.reg_btn
+{
+  width: 50%;
+  padding: 5px;
+  margin-top: 35px;
+      margin-left: 0px;
+
+
+
+     color: #5856d6;
+  border: none;
+}
+
+h2{
+  margin-bottom: 10px;
+}
+
+p{
+   margin-top: 7px;
+   margin-bottom: 10px;
+}
+#p-color
+{
+  color: rgb(7, 174, 241);;
+}
+
+
+@media screen and (min-width: 743px) and (max-width: 1226px) {
+
+      /* .col-md-6 {
+        flex: 0 0 auto;
+        width: 50%;
+      } */
+
+  
+
+}
+#registerBlock
+{
+   background-color: rgb(9, 174, 239);
+   margin-left: 10px;
+}

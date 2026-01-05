@@ -1,0 +1,186 @@
+<p>add-product works!</p>
+
+<div class="
+-fluid">
+  <form [formGroup]="Group" class="border p-3">
+    <div class="row g-0">
+      <div class="col text-center p-2 mb-3 bg-danger">
+        <span class="fs-3 "> Add Product</span>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-6">   
+        <div class="col mb-3">
+          <label for="name" class="form-label">Product Name</label>
+          <input type="text" class="form-control" name="name" id="name" placeholder="Enter the name"
+            formControlName="name" />
+        </div>
+        <div class="col mb-3">
+          <label for="categoryId" class="form-label">category Id</label>
+          <input type="text" class="form-control" name="categoryId" id="categoryId" placeholder="Enter the categoryId"
+            formControlName="categoryId" />
+        </div>
+
+        <div class="col mb-3">
+          <label for="price" class="form-label">price</label>
+          <input type="text" class="form-control" name="price" id="price" placeholder="Enter the price"
+            formControlName="price" />
+        </div>
+        <div class="col mb-3">
+          <label for="discount" class="form-label">discount</label>
+          <input type="text" class="form-control" name="discount" id="discount" placeholder="Enter the discount"
+            formControlName="discount" />
+        </div>
+      </div>
+      <div class="col-6">
+        <div class="col mb-3">
+          <label for="stock" class="form-label">stock</label>
+          <input type="number" class="form-control" name="stock" id="stock" placeholder="Enter the stock"
+            formControlName="stock" />
+        </div>
+
+
+
+        <div class="col mb-3">
+          <label for="Select Your PIC" class="form-label mb-3">Select YOUR PIC</label>
+
+          <input type="file" (change)="onFileSelected($event)" accept="image/*" />
+
+          <!-- <label for="ProfileImage" class="form-label">profileImage</label>
+          <input type="file" class="form-control" name="profileImage" id="profileImage" placeholder="select image" formControlName="profileImage" /> -->
+        </div>
+
+      </div>
+
+    </div>
+
+  </form>
+
+  <div class="col mb-3">
+    <label for="description" class="form-label">description</label>
+    <angular-editor class="description" [(ngModel)]="htmlContent" [config]="config"></angular-editor>
+
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <td>Title</td>
+        <td>Remove</td>
+
+      </tr>
+    </thead>
+    <tbody  *ngFor="let item of newArray;  let i = index;">
+      <tr >
+        <td><input type="text" [(ngModel)]="item.Title"></td>
+       
+        <td>
+          	<button class="btn btn-primary" (click)="addItem()" type="button">Add </button>
+          <button type="button" (click)="removeRow(i)">X {{i}}</button></td>
+      </tr>
+    </tbody>
+  </table>
+ 
+
+    <div class="row">
+      <div class="col-md-2"></div>
+      <div class="col-md-8">
+     
+
+       
+<div
+  class="card mt-3 p-4"
+  style="width: 100%;"
+  *ngFor="let item of mainpecifiactinarray; let i = index"
+>
+  <div align="end">
+    <i
+      class="fa fa-plus"
+      style="color: blue"
+      (click)="addMainSpecification()"
+    ></i>
+    &nbsp;
+    <i
+      class="fa fa-trash-o"
+      style="color: red"
+      (click)="removeMainSpecification(i)"
+       *ngIf="i != 0"
+    ></i>
+  </div>
+
+  <div class="card-body">
+    <div class="col mb-3">
+      <label class="form-label">Enter Main Specification</label>
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Enter Main Specification"
+        [(ngModel)]="item.mainspecification"
+        name="mainSpec{{ i }}"
+      />
+    </div>
+
+    <table class="subspecification">
+      <thead>
+        <tr>
+          <th>Sub Specification</th>
+          <th>Details</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr
+          *ngFor="
+            let sub of item.subspecifiactinarray;
+            let j = index
+          "
+        >
+          <td>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Sub Specification"
+              [(ngModel)]="sub.subspecification"
+              name="subSpec{{ i }}{{ j }}"
+            />
+          </td>
+          <td>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Enter Details"
+              [(ngModel)]="sub.details"
+              name="detail{{ i }}{{ j }}"
+            />
+          </td>
+          <td>
+            <i
+              class="fa fa-plus"
+              style="color: blue"
+              (click)="addSubSpecification(i)"
+            ></i>
+            &nbsp;
+            <i
+              class="fa fa-trash-o"
+              style="color: red"
+              (click)="removeSubSpecification(i, j)"
+              *ngIf="i != 0"
+            ></i>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+      </div>
+    </div>
+
+    <div class="col-6 offset-3 mt-3">
+      <div class="d-grid">
+        <button type="submit" (click)="addProductFromSubmited()" class="btn btn-primary">add Product</button>
+
+      </div>
+    </div>
+
+  
+</div>

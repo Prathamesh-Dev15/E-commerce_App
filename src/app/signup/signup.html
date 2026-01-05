@@ -1,0 +1,72 @@
+
+<div class="container-fluid mt-3 mb-3" >
+  <form  [formGroup] = "registerForm" (ngSubmit)="registerFromSubmited()" class="border p-3" >
+    <div class="row g-0">
+      <div class="col text-center p-2 mb-3 bg-primary">
+        <span class="fs-3" style="color: aliceblue;"> Create An Account</span>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="col mb-3">
+          <label for="roleId" class="form-label">roleId</label>
+          <input type="nu" class="form-control" name="roleId" id="roleId" placeholder="Enter the roleId" formControlName="roleId" />
+        </div>
+        <div class="col mb-3">
+          <label for="firstName" class="form-label">Firstname</label>
+          <input type="text" class="form-control" name="firstName" id="firstName"
+            placeholder="Enter the firstname"  formControlName="firstName"/>
+        </div>
+        <div class="col mb-3">
+          <label for="lastName" class="form-label">lastName</label>
+          <input type="text" class="form-control" name="lastName" id="lastName" placeholder="Enter the lastName" formControlName="lastName" />
+        </div>
+        <div class="col mb-3">
+          <label for="middleName" class="form-label">middleName</label>
+          <input type="text" class="form-control" name="firstname" id="middleName"
+            placeholder="Enter the middleName" formControlName="middleName"/>
+        </div>
+      </div>
+       <div class="col-md-6">
+        <div class="col mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" name="roleId" id="roleId" placeholder="Enter the Email" formControlName="email" />
+        </div>
+        <div class="col mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control" name="password" id="password"
+            placeholder="Enter the password " formControlName="password" />
+        </div>
+          <div class="col mb-3">
+          <label for="PhoneNumber" class="form-label">PhoneNumber</label>
+          <input type="text" class="form-control" name="PhoneNumber" id="PhoneNumber"
+            placeholder="enter the phone Number"  formControlName="phoneNumber" />
+        </div>
+     
+      
+         <div class="col mb-3">
+                    <label for="Select Your PIC" class="form-label mb-3">Select YOUR PIC</label>
+
+          <input type="file" (change)="onFileSelected($event)" accept="image/*" />
+
+         
+        </div>
+        
+      
+      </div>
+    
+    </div>
+   <div class="row">
+    <div class="col-md-12 ">
+      <div class="d-grid">
+          <button type="submit"  class="btn btn-primary">Register</button>
+
+      </div>
+    </div>
+  
+   </div>
+  </form>
+</div>
+
+
+

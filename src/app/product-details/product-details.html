@@ -1,0 +1,241 @@
+<!-- 
+
+
+
+<div class="container">
+  
+<section class="box">
+  <div class="content">
+
+    <div class="left">
+      <div class="product_img">
+                <img 
+               [src]="product?.productImageUrl" alt="{{ product?.name }}"
+                      style="height: 250px; width: 300px; border-radius:5px; object-fit:cover;">
+
+               
+               
+            
+      </div>
+      <div class="product_details">
+        <h4 class="title">{{product?.name}}</h4>
+        <p class="discription"></p>
+        <p class="price">{{product?.discount}} <span class="price_original">{{product?.price}}</span> <span class="offer"> 79% OFF</span></p>
+        <p class="other">inclusive of all taxes</p>
+      <div>
+        
+      </div>
+        <div class="row" style="display: flex;">
+          <div class="col-2 m-auto">
+              <button class="btn1"><i class="fa-solid fa-cart-plus"></i></button>
+          </div>
+          <div class="col-5 m-auto">
+              <button class="btn2"> PAY WITH EMI</button>
+          </div>
+          <div class="col-5 m-auto ">
+              <button  class="btn3"><i class="fa-solid fa-bolt"></i>Order Now</button>
+          </div>
+        
+          
+            
+           
+
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="product_description">
+        <h4>PRODUCT DESCRIPTION</h4>
+        <h4>{{product?.description}}</h4>
+        <p>Elevate your style with this classy pair of Casual Shoes from the house of Our brand. Featuring a contemporary refined design with exceptional comfort, this pair is perfect to give your quintessential dressing an upgrade.
+        </p>
+        <p><span class="highlight">Country of Origin -</span>
+          India
+        </p>
+        <p><span class="highlight">Manufactured By -</span>
+          S.K. INTERNATIONAL AJUDD PURAM BAGDA TAHSIL AGRA U.P. <span class="special">282001, 9759860599, sheela.woakers@gmail.com</span>
+        </p>
+        <p><span class="highlight">Packed By -</span>
+          S.K. INTERNATIONAL AJUDD PURAM BAGDA TAHSIL AGRA U.P. <span class="special">282001, 9759860599, sheela.woakers@gmail.com</span>
+        </p>
+        <p><span class="highlight">Commodity -</span> Men's Casual Shoes
+        </p>
+        <p><span class="highlight">Sold By -</span> Next Tree Private Limited
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+</div> -->
+
+<div class="container-fluid " >
+  <div class="row p-5">
+    <div class="col-5">
+      <div class="card p-4">
+   <div class="row">
+           <img 
+               [src]="product?.productImageUrl" alt="{{ product?.name }}"
+                      style="    border-radius: 5px;
+    width: 100%;
+    height: 100vh;border-radius:5px">
+
+    </div>
+  <div class="row mt-4">
+       
+    <div class="col-6">
+      <button class="btn1" (click)="goToCart()">
+
+            <i class="fa-solid fa-cart-plus"></i> &nbsp; Go to Cart
+
+      </button>
+    </div>
+          
+          <!-- <div class="col-6">
+              <button class="btn2"> PAY WITH EMI</button>
+          </div> -->
+          <div class="col-6">
+              <button  type="button"  class="btn3"  (click)="goToCheckout()">
+        <i class="fa-solid fa-bolt"></i> &nbsp;Order Now</button>
+       
+
+          </div>
+    </div>
+      </div>
+ 
+    </div>
+  
+
+    <div class="col-7">
+<!-- <div class="card p-4"> -->
+
+  
+ <div class="product_detail">
+  <div class="product_Name">
+
+   {{product?.name}}
+
+  </div>
+  <div class="review_rat">
+
+    4.52,147 Ratings & 169 Reviews
+  </div>
+    <div class="discount_price">
+       <span>Discount Price  :
+          
+             ₹{{product?.discountPercentage}}
+
+       </span>
+        <span>Discount Price  :
+          
+             ₹{{product?.discountAmount}}
+
+       </span>
+        <span>Discount Price  :
+          
+             ₹{{product?.finalPrice}}
+
+       </span>
+
+   
+    </div>
+        <div class="price">
+       <span> Price  :
+          <a style="text-decoration:line-through ; text-decoration-color: green;">₹{{product?.price}}</a>
+             
+
+       </span>
+
+   
+    </div>
+   
+
+
+  
+
+        <h4>PRODUCT DESCRIPTION</h4>
+         <div class="product-description">
+                <p [innerHTML]="product?.description"></p>
+            </div>
+                <div class="highlightss">
+       <!-- <span> Highlight  :
+          <ul>
+            <li *ngFor="let item of product?.highlight">
+              {{item}}
+            </li>
+            
+          </ul>
+             
+
+       </span> -->
+       <div class="row">
+        <div class="col-md-3"><span> Highlight</span></div>
+                <div class="col-md-9"><ul>
+            <li *ngFor="let item of product?.highlight">
+              {{item}}
+            </li>
+            
+          </ul></div>
+
+       </div>
+ <div class="row">
+  <div class="col-md-12">
+    <span>Specifications</span>
+  </div>
+
+  <div class="col-md-12" *ngFor="let item of specificationarrays">
+    <h4>{{ item.mainspecification }}</h4>
+
+    <ul>
+      <li *ngFor="let sub of item?.subspecifiactinarray">
+        {{ sub.subspecification }} : {{sub.details}}
+      </li>
+    </ul>
+  </div> 
+
+   <div class="row">
+  <div class="col-md-4">
+    <button class="btn btn-danger" (click)="decrement()">-</button>
+    <div class="quantcount">
+                      {{ quantity }}
+                    </div>
+    <button class="btn btn-primary" (click)="increment()">+</button>
+  </div>
+  <div class="col-md-4">
+    <button class="btn btn-primary" (click)="addToCart()">Add to Cart</button>
+  </div>
+  <div class="col-md-4">
+  </div>
+  
+</div>
+
+
+   
+    </div>
+        <!-- <p>Elevate your style with this classy pair of Casual Shoes from the house of Our brand. Featuring a contemporary refined design with exceptional comfort, this pair is perfect to give your quintessential dressing an upgrade.
+        </p>
+        <p><span class="highlight">Country of Origin -</span>
+          India
+        </p>
+        <p><span class="highlight">Manufactured By -</span>
+          S.K. INTERNATIONAL AJUDD PURAM BAGDA TAHSIL AGRA U.P. <span class="special">282001, 9759860599, sheela.woakers@gmail.com</span>
+        </p>
+        <p><span class="highlight">Packed By -</span>
+          S.K. INTERNATIONAL AJUDD PURAM BAGDA TAHSIL AGRA U.P. <span class="special">282001, 9759860599, sheela.woakers@gmail.com</span>
+        </p>
+        <p><span class="highlight">Commodity -</span> Men's Casual Shoes
+        </p>
+        <p><span class="highlight">Sold By -</span> Next Tree Private Limited
+        </p> -->
+      </div>
+<!-- </div> -->
+     
+    </div>
+
+    </div>
+    
+</div>

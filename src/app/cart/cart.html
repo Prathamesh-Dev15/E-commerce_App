@@ -1,0 +1,207 @@
+<div class="container-fluid" *ngIf="cart?.productDetailsResponseEntities?.length > 0 ; else emptyCart">
+
+  <div class="row" style="background-color:  #f1f3f6;">
+    <div class="col-md-1"></div>
+    <div class="col-md-10">
+      <div class="row">
+        <div class="col-md-7 mt-4 mb-2">
+          <div class="card">
+            <div class="card-body">
+              <h5 class="card-title" style="color: gray">Cart details </h5>
+            
+
+              <div class="row" *ngFor="let item of cart?.productDetailsResponseEntities">
+                <div style="display: floatleft">
+                        <input type="checkbox" [(ngModel)]="item.isSelected" />
+
+
+                </div>
+
+
+               
+                <div class="col-3">
+                  <div>
+                    <img [src]="item.productImageUrl" class="img-thumbnail mt-10" />
+
+                  </div>
+
+                </div>
+                  
+
+                <div class="col-9">
+
+
+                  <p class="itemName" (click)="productDeatils1(item.id)">
+                    {{ item.name }} 
+
+
+                  </p>
+
+
+                     
+             
+
+                  <p style="color: grey;">
+                    Seller:Nashik E-Commerce:
+                    <img src="../../Assets/Images/flp.png" alt="Plus Icon" height="12" />
+
+
+                  </p>
+
+                  <!-- <p>
+                  Price
+                  <span>
+                    <s class="oldPrice">₹{{ item.price }}</s></span
+                  >
+                </p>
+                 <p>
+                  Discount
+                  <span class="itemDiscountVal">{{ item.discountPercentage }}% Off </span>
+                </p>
+                <p>
+                  available Price
+                  <span class="itemDiscountVal">₹{{ item.finalPrice }}</span>
+                </p> -->
+                  <div class="row mt-1 mb-2">
+                    <div class="col-md-3">
+                      <p>
+
+                        <span>
+                          <s class="oldPrice">₹{{ item.price }}</s></span>
+                      </p>
+                    </div>
+                    <div class="col-md-3">
+                      <p>
+                        <span class="itemDiscountVal">₹{{ item.finalPrice }}</span>
+                      </p>
+                    </div>
+                    <div class="col-md-3 mb-2 ">
+                      <p>
+                        <span id="discountperc">{{ item.discountPercentage }}% Off <i class="bi-info-circle"></i>
+                        </span>
+
+                      </p>
+                    </div>
+                    <p class="mb-1 ">
+                      + ₹{{item.promiseFee}} Protect Extra Fee
+                      <i class="bi-info-circle"></i>
+
+                    </p>
+                    <p>Or Pay
+                      {{item.finalPrice}} + <img src="../../Assets/Images/icon.webp" alt="Plus Icon" height="12" />
+                      {{item.promiseFee}}
+
+
+
+
+                    </p>
+
+                  </div>
+
+
+
+
+                </div>
+
+
+
+
+                <div class="row mt-1 mb-4">
+                  <div class="col-md-3 " id="qun">
+
+                    <button class="btn-plus" (click)="incrementQuantity(item)">+</button>
+                    <div class="quantcount">
+                      {{ item.quantity }}
+                    </div>
+
+                    <button class="btn-minus" (click)="decremenetQuantity(item)">-</button>
+                  </div>
+                  <div class="col-md-3 sfl">
+                    <button class="btn btn-primary">Save</button>
+                  </div>
+                  <div class="col-md-3 sfl" (click)="removeItem(item)">
+                    <button class="btn btn-danger">Remove</button>
+                  </div>
+                  <div class="col-md-3 sfl" (click)="goToOrder()">
+                    <button class="btn btn-warning" >Order Now</button>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-md-1 mt-2"></div>
+        <div class="col-md-4 mt-4 mb-2 price-sticky">
+          <div class="card">
+            <div class="card-body" style="border-bottom: 1px solid #b0b3b8;">
+              <h5 class="card-title" style="color: gray">Price details</h5>
+
+
+
+
+            </div>
+            <div class="card-body">
+              <div class="row">
+                <div class="col-6 ">Price <img src="../../Assets/Images/ic.png" alt="Plus Icon" height="17" /></div>
+                <div class="col-6 values">₹{{ priceDetails?.totalPrice }}</div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="row">
+                <div class="col-6">Discount </div>
+                <div class="col-6 values" style="color: #26d517;"> -₹{{ priceDetails?.totalDiscount}}</div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="row">
+                <div class="col-6">Extra Fee <img src="../../Assets/Images/ic.png" alt="Plus Icon" height="17" /></div>
+                <div class="col-6 values">₹{{ priceDetails?.promiseFee}}</div>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="row">
+                <div class="col-6 TM">Total Amount</div>
+                <div class="col-6 TMV ">₹{{ priceDetails?.totalAmount}}</div>
+              </div>
+              <hr style="text-decoration: dotted" />
+              <b class="boldtext">You will save {{ priceDetails?.totalDiscount }} on this
+                order</b>
+
+            </div>
+
+          </div>
+          <div id="rowdes">
+            <div class="divIcon">
+              <i id="IconDesign"> </i>
+              <h6>
+                Safe and Secure Payments Easy returns. 100% Authentic products.
+              </h6>
+            </div>
+          </div>
+
+        </div>
+        <div class="row">
+          <button class="btn btn-sm-primary" (click)="goToOrder()">continuo</button>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-md-1"></div>
+  </div>
+</div>
+
+<ng-template #emptyCart>
+  <div class="text-center mt-5">
+    <img src="../../Assets/Images/emptycartimg.webp" class="img-fluid" alt="Responsive image">
+
+    <h5 class="mt-5">Your cart is empty!</h5>
+    <p class="mt-2">Add products to your cart to continue.</p>
+    .
+    <button class="btn btn-primary" (click)="goToHome()">Shop Now</button>
+  </div>
+</ng-template>
